@@ -1,0 +1,306 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.section_header{
+    background: black;
+    width: 1536px;
+    height: 100vh;
+    padding: 20px 140px;
+    color: gray;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.apple_watch_img:hover{
+    transition: all .7s;
+    margin-top: 10px;
+    width: 25px;
+}
+.header_logo{
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.header_logo a{
+    text-decoration: none;
+    color: #fff;
+    text-shadow: #fff 5px 6px 3px;
+    transition: all .7s;
+}
+.header_logo a:hover{
+    padding-left: 10px;
+    cursor: pointer;
+}
+.links{
+    display: flex;
+    transition: all 2s;
+    flex-direction: row;
+    gap: 25px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.links a{
+    transition: all .7s;
+    text-decoration: none;
+    color: grey;
+    cursor: pointer;
+}
+.links a:hover{
+    padding-top: 10px;
+}
+.header_last_links{
+    display: flex;
+    gap: 20px;
+    transition: all 7s;
+}
+.header_last_links a{
+    transition: all .7s;
+}
+.header_last_links a:hover{
+    margin-top: 10px;
+}
+.header_section_end{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+.header_section_end_child h1{
+    font-size: 80px;
+    color: #fff;
+    transition: all 1s;
+}
+.header_section_end_child p{
+    padding: 20px 0px;
+
+}
+.header_section_end_child p{
+    transition: all 5s;
+}
+.Brand_finder img{
+    background-color: black;
+    padding: 5px;
+    border-radius: 50%;
+}
+.Brand_finder input{
+    padding: 10px;
+    transition: all .7s;
+    border: #fff;
+    margin-left: -100px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.Brand_finder input:hover{
+    color:white;
+    background-color: black;
+} 
+.Brand_finder_watch{
+    transition: all .7s;
+}
+.Brand_finder button{
+    background-color:dodgerblue;
+    border-radius: 10px;
+    font-size: 20px;
+    color: #fff;
+    margin: -20px -10px;
+    padding: 15px 20px;
+    border: none;
+    transition: all .1s;
+    cursor: pointer;
+}
+.Brand_finder button:active{
+    color: gray;
+    background-color: black;
+}
+.Brand_finder{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+}
+.Brand_finder_watch{
+    transition: all .7s;
+}
+.Brand_finder_watch:hover{
+    margin-left: 100px;
+}
+/*first section end*/
+/*second section start*/
+.second_section{
+    padding: 20px 140px;
+}
+.small_card_div{
+    display: flex;
+    justify-content: space-around;
+}
+.small_card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 300px;
+    background-color:#f6f6f6;
+    border-radius: 10px;
+    padding: 20px;
+}
+.small_card div h1{
+    font-size: 30px;
+}
+.watch_tittle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.place{
+    color: #516ddb;
+    font-size: 20px;
+    margin-top: 150px;
+}
+.Latest{
+    font-size: 34px;
+}
+.big_card_div{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    text-align: center;
+}
+.big_card_div_2{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+.big_card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #f6f6f6;
+}
+.big_card_img{
+    background-color: #516ddb;
+    padding: 30px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.big_card_h1{
+    padding-top: 20px;
+}
+.big_card_div span{
+    font-size: 20px;
+    color: grey;
+    margin-right: 5px;
+}
+.big_card_div_2 span{
+    font-size: 20px;
+    color: grey;
+    margin-right: 5px;
+}
+.big_card_div p{
+    font-size: 30px;
+}
+.big_card_div_2 p{
+    font-size: 30px;
+}
+.Show_btn{
+    margin: 0 auto;
+    padding: 10px 40px;
+    font-size: 20px;
+    border: none;
+    background-color: #516ddb;
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    margin-top: 50px;
+   
+}
+.People_card{
+    background-color: #f6f6f6;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+.People_card_div{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.People_card P{
+    color: gray;
+    cursor: pointer;
+}
+.h1{
+    display: flex;
+    justify-content: center;
+    margin-top: -50px;
+    margin-bottom: 50px;
+    font-size: 100px;
+    color: grey;
+    cursor: pointer;
+}
+.h1 span{
+    color: #516ddb;
+}
+.Newsletter_div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f6f6f6;
+    gap: 100px;
+    width: 1000px;
+    border-radius: 20px;
+    padding: 30px 50px;
+    margin-bottom: 100px;
+    margin-left: 260px;
+}
+.Newsletter{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.Newsletter h1{
+    font-size: 45px;
+}
+.Newsletter p{
+    font-size: 20px;
+    color:grey;
+}
+.Newsletter div{
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+    padding: 8px;
+    border-radius: 10px;
+}
+.Newsletter div input{
+    border: none;
+    font-size: 17px;
+    margin-left: -50px;
+}
+.Newsletter button{
+    color: white;
+    background-color: #516ddb;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-right: -65px;
+}
+/*second section end*/
+footer div{
+    background-color: black;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
